@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Desarrollo de Aplicaciones Móviles",
+    "docente": "Juan Gómez",
+    "creditos": 4,
+    "ciclo": "III"
+  },
+  {
+    "id": 2,
+    "nombre": "Base de Datos Avanzadas",
+    "docente": "María López",
+    "creditos": 3,
+    "ciclo": "IV"
+  },
+  {
+    "id": 3,
+    "nombre": "Programación Web",
+    "docente": "Carlos Ramírez",
+    "creditos": 4,
+    "ciclo": "V"
+  },
+  {
+    "id": 4,
+    "nombre": "Inteligencia Artificial",
+    "docente": "Ana Martínez",
+    "creditos": 5,
+    "ciclo": "VI"
+  },
+  {
+    "id": 5,
+    "nombre": "Seguridad Informática",
+    "docente": "Luis Fernández",
+    "creditos": 3,
+    "ciclo": "VII"
+  }
+]
+
